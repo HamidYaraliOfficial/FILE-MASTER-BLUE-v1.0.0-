@@ -1,0 +1,114 @@
+=====================================================================
+متن‌های ثبت برنامه در کافه‌بازار و مایکت  /  Store listing texts (Cafe Bazaar + Myket)
+فایل مستر  -  File Master Blue  -  v1.0.0 (versionCode 10000)
+سازندگان / Developers: حمید و حامد یارعلی  -  Hamid & Hamed Yarali
+=====================================================================
+نکتهٔ مهم: این برنامه «بازی» نیست؛ یک برنامهٔ کاربردی (ابزار / مدیریت فایل) است. در پنل، دستهٔ «ابزار/کاربردی» را انتخاب کن.
+حد دقیق طول «توضیحات کوتاه» در پنل بازار/مایکت را نمی‌دانم و ممکن است عوض شود؛ متن‌های کوتاه زیر عمداً حدود ۶۰ تا ۷۰ نویسه‌اند. اگر پنل خطا داد کوتاه‌ترشان کن.
+تصاویر: پوشهٔ Screenshots/fa و Screenshots/en (۱۶۰۰×۹۰۰). آیکون: Store/icon-512x512.png
+تصاویر شبیه‌سازی‌شده از خود برنامه با داده‌های نمونه‌اند، نه عکس از گوشی واقعی.
+
+---------------------------------------------------------------------
+۱) نام فارسی برنامه  (فقط نام؛ بدون قیمت، امتیاز، ایموجی و نماد)
+---------------------------------------------------------------------
+فایل مستر
+
+---------------------------------------------------------------------
+۲) نام انگلیسی برنامه
+---------------------------------------------------------------------
+File Master Blue
+
+---------------------------------------------------------------------
+۳) توضیحات کوتاه فارسی
+---------------------------------------------------------------------
+مدیریت آفلاین فایل‌ها با جست‌وجو، ZIP و گاوصندوق رمزگذاری‌شده
+
+---------------------------------------------------------------------
+۴) توضیحات کوتاه انگلیسی  (Short description)
+---------------------------------------------------------------------
+Offline file manager: search, duplicates, ZIP and a private vault
+
+---------------------------------------------------------------------
+۵) توضیحات فارسی  (کامل)
+---------------------------------------------------------------------
+فایل مستر یک مدیریت‌کنندهٔ فایل سبک و کاملاً آفلاین برای اندروید است. فقط پوشه‌هایی را می‌بیند که خودت با انتخابگر پوشهٔ اندروید انتخاب می‌کنی؛ برنامه هیچ مجوزی نمی‌خواهد، به اینترنت وصل نمی‌شود، تبلیغ ندارد و خرید درون‌برنامه‌ای ندارد.
+
+امکانات:
+• مرور فایل‌ها و پوشه‌ها با نمای فهرست، شبکه‌ای، فشرده و جزئیات؛ انتخاب چندتایی
+• کپی، انتقال، تغییر نام، ساخت پوشه، حذف با تأیید، اشتراک‌گذاری، علاقه‌مندی‌ها و فایل‌های اخیر
+• انتقال امن: فایل اصلی فقط بعد از کپی و بررسی موفق حذف می‌شود (تأیید با چک‌سام اختیاری)
+• جست‌وجوی سریع با فیلتر نوع، حجم، تاریخ و پسوند
+• یافتن فایل‌های دقیقاً تکراری بر اساس محتوا (SHA-256)؛ بازبینی پیش از حذف و حفظ همیشگی دست‌کم یک نسخه
+• یافتن عکس‌های مشابه (برآورد ظاهری) و مقایسهٔ کنار هم
+• تحلیل حافظه: دسته‌ها، پوشه‌های پرحجم، فایل‌های بزرگ و قدیمی، پیش‌بینی از تاریخچهٔ اسکن‌ها
+• پاک‌سازی بازبینی‌شده: پوشه‌های خالی، فایل‌های موقت و APKهای قدیمی (هیچ‌چیز خودکار حذف نمی‌شود)
+• ساخت و استخراج ZIP با چند سطح فشرده‌سازی؛ جلوگیری از مسیرهای خطرناک و بمب فشرده‌سازی؛ فایل اجرایی هرگز اجرا نمی‌شود
+• چک‌سام MD5 / SHA-1 / SHA-256، مقایسهٔ دو فایل و نمایش تفاوت متن
+• تغییر نام گروهی با پیش‌نمایش، قانون‌های سازمان‌دهی و پوشه‌های هوشمند
+• پیش‌نمایش عکس، ویدئو، صوت، PDF، متن، JSON، CSV و کد
+• گاوصندوق خصوصی با رمزنگاری AES-256-GCM و قفل خودکار؛ صفحه در برابر اسکرین‌شات محافظت می‌شود
+• مدیریت APK: نمایش نام، بسته، نسخه و اثر انگشت گواهی
+• فارسی (راست‌به‌چپ، تقویم جلالی) و انگلیسی؛ حالت روشن و تیره؛ چند طیف آبی
+
+نیازمندی: اندروید ۷٫۰ یا بالاتر.
+
+محدودیت‌های نسخهٔ ۱٫۰: چون برنامه بدون مجوز حافظه کار می‌کند، فقط پوشه‌هایی که انتخاب کنی قابل مدیریت‌اند (اندروید ۱۱ به بالا انتخاب کل حافظه و خود پوشهٔ Download را اجازه نمی‌دهد). فقط ZIP پشتیبانی می‌شود (بدون ZIP رمزدار، RAR و 7Z). انتقال با Wi-Fi، حساب‌های ابری و قفل بیومتریک در این نسخه نیست.
+
+سازندگان: حمید و حامد یارعلی
+
+---------------------------------------------------------------------
+۶) توضیحات انگلیسی  (Full description)
+---------------------------------------------------------------------
+File Master Blue is a light, fully offline file manager for Android. It sees only the folders you choose with Android's own folder picker. It asks for no permissions, never connects to the internet, and has no ads and no in-app purchases.
+
+Features:
+• Browse files and folders in list, grid, compact and detailed views; multi-select
+• Copy, move, rename, create folders, delete with confirmation, share, favorites and recent files
+• Safe move: the original is removed only after the copy is verified (optional checksum verification)
+• Fast search with type, size, date and extension filters
+• Exact duplicate finder based on real content (SHA-256); you review every file and at least one copy always stays
+• Similar photo finder (visual estimate) with side-by-side comparison
+• Storage analysis: categories, heavy folders, large and old files, forecast from your own scan history
+• Reviewed cleanup: empty folders, temporary files and old APKs (nothing is deleted automatically)
+• Create and extract ZIP with several compression levels; blocks dangerous paths and decompression bombs; executables are never run
+• MD5 / SHA-1 / SHA-256 checksums, file comparison and text diff
+• Batch rename with preview, organizer rules and smart folders
+• Preview images, video, audio, PDF, text, JSON, CSV and code
+• Private vault with AES-256-GCM encryption and auto-lock; the screen is protected from screenshots
+• APK manager: name, package, version and certificate fingerprint
+• Persian (right-to-left, Jalali calendar) and English; light and dark themes; several blue shades
+
+Requires Android 7.0 or newer.
+
+Limits of version 1.0: because the app works without a storage permission, it can manage only the folders you pick (Android 11+ does not allow choosing the whole storage or the Download folder itself). Only ZIP is supported (no password-protected ZIP, RAR or 7Z). Wi-Fi transfer, cloud accounts and biometric lock are not included yet.
+
+Developers: Hamid & Hamed Yarali
+
+---------------------------------------------------------------------
+۷) یادداشت برای بررسی‌کنندهٔ بازار / Note for the store reviewer
+---------------------------------------------------------------------
+Package name : com.hamidyarali.filemasterblue
+Version      : 1.0.0  (versionCode 10000)   minSdk 24 / targetSdk 34
+Signing      : signed with a dedicated release key (certificate CN=Hamid Yarali, OU=File Master Blue). NOT the Android debug key. APK signature schemes v1+v2+v3.
+Permissions  : none declared (no storage, no network, no other permission).
+Network      : none. The app is fully offline and sends no data anywhere. No ads, no analytics, no in-app purchases, no data collection.
+Content      : original work by Hamid Yarali and Hamed Yarali. Only bundled third-party asset: the Vazirmatn font (SIL OFL 1.1), included locally.
+Type         : utility (file manager) - not a game.
+
+Quick test guide:
+1) Open the app and finish the 3-step intro; when asked, tap the system folder picker and choose a folder such as Documents or Pictures (Android requires this; that is why no storage permission is needed).
+2) Home -> "Scan storage" to see the storage ring and suggestions.
+3) Files tab: open the folder, long-press a file to select it, try Copy/Rename; deletion always asks for confirmation.
+4) Tools -> Duplicate finder -> Start scan; Tools -> ZIP archives to create/extract a ZIP; Tools -> Private vault to create a vault with a password.
+Settings -> Language switches between Persian (RTL) and English (LTR).
+
+یادداشت فارسی برای بررسی‌کننده: برنامه «ابزار» است نه بازی؛ بدون مجوز، بدون اینترنت، بدون تبلیغ و بدون جمع‌آوری داده. با کلید ریلیز اختصاصی امضا شده (نه کلید دیباگ). برای آزمایش سریع: برنامه را باز کن، یک پوشه (مثلاً Documents) را در انتخابگر اندروید برگزین، سپس «اسکن حافظه» و ابزارها را امتحان کن.
+
+---------------------------------------------------------------------
+۸) یادآوری قوانین بازار / Reminders
+---------------------------------------------------------------------
+• انتشار پس از هر ارسال تا حداکثر ۳ روز کاری طول می‌کشد (پنجشنبه و جمعه کاری نیست).
+• پیام‌های بازار به ایمیل ثبت‌نام توسعه‌دهنده می‌آید؛ آن را چک کن.
+• رده‌بندی سنی را خودت در پنل انتخاب می‌کنی.
+• نام برنامه: بدون قیمت، امتیاز، ایموجی و نماد. هر آپدیت باید versionCode بالاتر و همان کلید امضا را داشته باشد.
+• مایکت: همین متن‌ها و تصاویر را استفاده کن؛ ابعاد و حدود دقیق فیلدها را در پنل مایکت بررسی کن (من از حدود فعلی آن مطمئن نیستم).
